@@ -1,0 +1,13 @@
+[project]
+name = "poinz-python-bot"
+version = "0.1.0"
+description = "Websocket socket.io client for poinz.io."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "aiohttp>=3.13.3",
+    "nanoid>=2.0.0",
+    "python-engineio==4.13.0",
+    "python-socketio==5.8.0",
+    "websocket-client>=1.9.0",
+]
